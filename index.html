@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нотатки завдань</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <header>
+            <h1>Планувальник</h1>
+        </header>
+
+        <form id="task-form">
+            <div class="input-group">
+                <label for="task-name">Назва завдання</label>
+                <input type="text" id="task-name" placeholder="Введіть назву..." required>
+            </div>
+            
+            <div class="input-group">
+                <label for="task-category">Категорія</label>
+                <select id="task-category" required>
+                    <option value="" disabled selected>Оберіть категорію</option>
+                    <option value="Робота">Робота</option>
+                    <option value="Навчання">Навчання</option>
+                    <option value="Особисте">Особисте</option>
+                    <option value="Інше">Інше</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Створити</button>
+        </form>
+
+        <section id="cards-container"></section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
